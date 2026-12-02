@@ -75,4 +75,8 @@ class Auditstream < Formula
     # sample files.
     pkgshare.install(*leftover_contents) unless leftover_contents.empty?
   end
+
+  test do
+    assert_match "auditstream #{version}", shell_output("#{bin}/auditstream --version")
+  end
 end
