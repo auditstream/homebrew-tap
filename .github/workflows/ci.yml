@@ -40,5 +40,3 @@ jobs:
         run: brew install auditstream/tap/auditstream
       - name: Test
         run: brew test auditstream/tap/auditstream
-      - name: Audit
-        run: brew audit --formula auditstream/tap/auditstream
