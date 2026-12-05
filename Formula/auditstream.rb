@@ -1,25 +1,25 @@
 class Auditstream < Formula
   desc "CLI binary for the Auditstream database audit trail engine"
   homepage "https://auditstream.dev"
-  version "0.2.6"
+  version "0.2.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.6/auditstream-aarch64-apple-darwin.tar.xz"
-      sha256 "b78cb0283ff17bce6cfd8a237e05fe554b488087520c609660d26f025251f6cc"
+      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.7/auditstream-aarch64-apple-darwin.tar.xz"
+      sha256 "e9a0b3513ce2e7f54a93db53292a429c8210f6b34f09ba4e1279e75e2f5af538"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.6/auditstream-x86_64-apple-darwin.tar.xz"
-      sha256 "1696dba79e3375587f1acda0025253895bb3fafbadfff20ae6c8335eb9491608"
+      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.7/auditstream-x86_64-apple-darwin.tar.xz"
+      sha256 "b9ca96af6cb3fbc3fcb01204c41dbca427de228ff28a77341eac1388fece123d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.6/auditstream-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "14d7240cb81250848d9cb58b2c88e09b989c0c778ab45b753d0f1bc6d5ebdd46"
+      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.7/auditstream-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "284805e9b811a7bfc2a4f253fb4becb5da7aa90957dac04451e75868e4837850"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.6/auditstream-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a9fbec0fb71705c710a0f6513e6795aa6a27db151b22cbb6e58b31a794e27ac"
+      url "https://github.com/auditstream/auditstream/releases/download/auditstream-v0.2.7/auditstream-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3644484e0497d9827d6f7390648d5821a18490c745164d4f9a005330c6591855"
     end
   end
   license "MIT"
